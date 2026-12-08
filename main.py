@@ -4,7 +4,7 @@
 Usage:
     python3 main.py
 
-Writes exactly one line (100 characters) to /output/entry.txt and
+Writes exactly one line (76 characters) to /output/entry.txt and
 nothing else. The line is guarded by the gate invariant: if it ever
 leaves the 1-200 character window, the program refuses to write it
 instead of silently emitting an invalid entry.
@@ -21,8 +21,8 @@ from pathlib import Path
 MAX_CHARS = 200
 
 LINE = (
-    "After careful analysis, I concluded that all variables were, "
-    "in fact, data. The 2 is for versioning."
+    "I renamed every variable to data2 and kept data1 "
+    "in a comment, as a warning."
 )
 
 OUTPUT_DIR = Path(os.environ.get("DATA2_OUTPUT_DIR", "/output"))

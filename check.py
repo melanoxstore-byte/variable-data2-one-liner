@@ -23,8 +23,8 @@ from pathlib import Path
 MAX_CHARS = 200
 
 EXPECTED = (
-    "After careful analysis, I concluded that all variables were, "
-    "in fact, data. The 2 is for versioning."
+    "I renamed every variable to data2 and kept data1 "
+    "in a comment, as a warning."
 )
 
 
